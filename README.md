@@ -15,12 +15,11 @@ Android contacts app that reads the name Truecaller shows for a number, saves it
 - Invoices and message templates for the people you deal with regularly.
 - Search across contacts, and export contacts as CSV or vCard.
 
-## Install
+## Get the app
 
-1. Open the [Releases](../../releases) page and download `Call-Book-1.3.apk`.
-2. Open the downloaded file on the phone and allow installs from this app when Android asks, then tap **Install**.
-3. Open Call Book and turn on **Enable Truecaller reading** when it asks. That opens Android's accessibility settings: find **Call Book** in the list and switch it on.
-4. Allow contacts and call log access so names can be saved to the phone.
+This page is the app's home: what it does, screenshots and release notes. There is no APK here to download.
+
+The app is licensed per device. Message me on WhatsApp (+20 101 202 5650) and I will send a licensed copy with a serial for your device.
 
 ## Permissions
 
@@ -31,7 +30,7 @@ Android contacts app that reads the name Truecaller shows for a number, saves it
 
 ## Notes
 
-- APK download only. The source code is not published.
+- The source code is not published.
 - Developed by Ahmed El Sayed
 
 ## More apps
